@@ -1,0 +1,36 @@
+# Ignore environment files (keep secrets out of Git)
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Chroma DB folder
+.chroma/
+
+# Logs, coverage, build
+*.log
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+htmlcov/
+
+# IDE / editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
