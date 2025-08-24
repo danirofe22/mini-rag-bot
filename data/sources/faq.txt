@@ -1,4 +1,56 @@
-HORARIO: Atendemos de lunes a viernes de 9:00 a 18:00.
-DEVOLUCIONES: Puedes devolver en 30 días con ticket de compra.
-ENVÍOS: Envíos 24-48h península. Gratis desde 50€.
-SOPORTE: soporte@empresa.com responde en 24h.
+PREGUNTAS FRECUENTES (FAQ)
+
+HORARIOS DE ATENCIÓN
+- Nuestro horario de atención al cliente es de lunes a viernes de 9:00 a 18:00 horas.
+- No ofrecemos atención telefónica los fines de semana ni festivos nacionales.
+- Durante el mes de agosto, el horario se reduce a 9:00 a 15:00 horas.
+
+CONTACTO
+- Puedes contactarnos a través de soporte@empresa.com.
+- El tiempo de respuesta medio por correo electrónico es de 24 horas laborables.
+- También atendemos vía WhatsApp en el número +34 600 123 456.
+
+PAGOS
+- Aceptamos los siguientes métodos de pago: tarjeta de crédito/débito (Visa, MasterCard, American Express), PayPal y Bizum.
+- No aceptamos pagos contra reembolso.
+- Todos los pagos se procesan a través de plataformas seguras con encriptación SSL.
+
+CUENTAS DE USUARIO
+- Crear una cuenta es gratuito y te permite acceder al historial de pedidos.
+- Puedes actualizar tus datos personales desde el panel de usuario.
+- Para recuperar tu contraseña, utiliza la opción "¿Olvidaste tu contraseña?" en la página de inicio de sesión.
+
+PRODUCTOS
+- Todos nuestros productos incluyen IVA en el precio final mostrado.
+- Los artículos en oferta estarán disponibles hasta fin de existencias.
+- Ofrecemos garantía legal de 2 años en todos los productos, conforme a la legislación vigente.
+
+ENVÍOS (resumen, detalles en envios.txt)
+- Los pedidos peninsulares llegan en 24-48 horas.
+- Envíos gratuitos a partir de 50€ de compra.
+- Ofrecemos envíos a la Unión Europea con coste fijo de 12,90€.
+
+DEVOLUCIONES (resumen, detalles en devoluciones.txt)
+- Plazo de 30 días naturales para solicitar una devolución.
+- El reembolso se efectúa en 7-10 días hábiles tras recibir el producto.
+- Las devoluciones son gratuitas si el producto está defectuoso o enviado por error.
+
+GARANTÍA Y REPARACIONES
+- Todos los productos cuentan con garantía legal de 2 años.
+- Si el producto presenta un defecto de fabricación, lo repararemos o sustituiremos sin coste.
+- Para gestionar la garantía, contacta en soporte@empresa.com indicando el número de pedido.
+
+PROMOCIONES Y DESCUENTOS
+- Los cupones de descuento deben aplicarse en el carrito antes de completar la compra.
+- Solo se puede usar un cupón por pedido.
+- Las promociones no son acumulables salvo indicación contraria.
+
+SOPORTE TÉCNICO
+- Nuestro equipo de soporte puede ayudarte con incidencias relacionadas con el pedido.
+- El tiempo de resolución habitual es de 1 a 3 días laborables.
+- Si el caso es urgente, incluye “URGENTE” en el asunto de tu correo para priorizarlo.
+
+OTROS
+- Ofrecemos tarjetas regalo con importes desde 20€ hasta 200€.
+- Para empresas, disponemos de condiciones especiales de compra por volumen.
+- Puedes suscribirte a nuestra newsletter para recibir ofertas exclusivas.
